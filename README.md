@@ -17,7 +17,7 @@ notes on how the apps that run on it get deployed.
 |---|---|---|
 | themesong client | [themesong-client](https://github.com/harnettmatt/themesong-client) | GitHub Actions → SSH (`PI_HOST`/`PI_USERNAME`/`PI_KEY` secrets) |
 | themesong API | [themesong-api](https://github.com/harnettmatt/themesong-api) | GitHub Actions → SSH |
-| this repo | pi-server | GitHub Actions → SSH, then `make rebuild` in `~/pi-server` |
+| this repo | pi-server | GitHub Actions → SSH, then `make rebuild` in `~/development/pi-server` |
 | Wheel of Galby | galbraith-route-generator (private) | Self-hosted GitHub Actions runner on the Pi |
 | Media stack (Jellyfin, Dispatcharr, *arr) | pi-media-stack (private) | By hand; config kept in sync with the Pi |
 
